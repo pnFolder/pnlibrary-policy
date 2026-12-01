@@ -3,8 +3,8 @@ package pnfolder.policy;
 import java.util.Collections;
 import java.util.Set;
 import org.pnfolder.pnlibrary.api.remote.RemotePolicy;
-import org.pnfolder.pnlibrary.api.remote.RemotePolicyContext;
-import org.pnfolder.pnlibrary.api.remote.RemotePolicyResult;
+import org.pnfolder.pnlibrary.api.remote.context.RemotePolicyContext;
+import org.pnfolder.pnlibrary.api.remote.result.RemotePolicyResult;
 
 /** Удалённая политика PnCases: запрещает запуск только версий из списка BLOCKED, остальным разрешает. */
 public final class PnCasesPolicy implements RemotePolicy {
